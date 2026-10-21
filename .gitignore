@@ -1,0 +1,36 @@
+# Ignore VS Code local configuration settings
+.vscode/
+
+# Ignore dependency directories
+node_modules/
+jspm_packages/
+
+# Ignore environment variables / secrets
+.env
+*.env.local
+
+# Ignore build outputs
+dist/
+build/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+## thisfolder 
+Call*.py
+
+# config files 
+ConfigDir/*.*
+
+#Z files 
+Z_*.*
+
+# sec item 
+token.json
